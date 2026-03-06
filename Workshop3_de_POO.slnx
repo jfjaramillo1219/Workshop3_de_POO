@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Workshop3_de_POO.App/Workshop3_de_POO.App.csproj" />
+  <Project Path="Workshop3_de_POO.Backend/Workshop3_de_POO.Backend.csproj" />
+</Solution>
